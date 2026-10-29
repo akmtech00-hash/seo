@@ -24,6 +24,8 @@ def execute_maintenance_pipeline():
     # Check psycopg2 availability
     try:
         import psycopg2
+import utils.transport
+import utils.session
         conn = psycopg2.connect(
             dbname=DB_NAME, user=DB_USER, password=DB_PASS, host=DB_HOST, port="5432",
             connect_timeout=3
